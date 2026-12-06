@@ -78,31 +78,10 @@ STRICT RULES:
     return json.loads(response.text)
 
 def generate_hero_card_img(model):
-    provider = model["id"].split("/")[0].upper()
-    name_clean = model["name"][:34]
-    ctx_k = f"{model['context'] // 1000}K" if model['context'] < 1000000 else f"{model['context'] / 1000000:.1f}M"
-    
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-      <rect width="1200" height="630" fill="#0A0A0A"/>
-      <rect x="40" y="40" width="1120" height="550" rx="16" fill="#111827" stroke="#1F2937" stroke-width="2"/>
-      <rect x="80" y="85" width="180" height="36" rx="6" fill="#FF6B00"/>
-      <text x="170" y="109" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">{provider}</text>
-      <text x="1120" y="110" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#9CA3AF" text-anchor="end">GODEDILABS BENCHMARK</text>
-      <text x="80" y="210" font-family="Arial, sans-serif" font-size="46" font-weight="bold" fill="#FFFFFF">{name_clean}</text>
-      <text x="80" y="260" font-family="Arial, sans-serif" font-size="22" fill="#94A3B8">API Pricing, Token Economics & Inference Cost Matrix</text>
-      <line x1="80" y1="310" x2="1120" y2="310" stroke="#1E293B" stroke-width="2"/>
-      <rect x="80" y="350" width="320" height="170" rx="12" fill="#0F172A" stroke="#334155"/>
-      <text x="110" y="395" font-family="Arial, sans-serif" font-size="16" fill="#94A3B8">INPUT / 1M TOKENS</text>
-      <text x="110" y="465" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#38BDF8">${model['in_price']}</text>
-      <rect x="440" y="350" width="320" height="170" rx="12" fill="#0F172A" stroke="#334155"/>
-      <text x="470" y="395" font-family="Arial, sans-serif" font-size="16" fill="#94A3B8">OUTPUT / 1M TOKENS</text>
-      <text x="470" y="465" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#4ADE80">${model['out_price']}</text>
-      <rect x="800" y="350" width="320" height="170" rx="12" fill="#0F172A" stroke="#334155"/>
-      <text x="830" y="395" font-family="Arial, sans-serif" font-size="16" fill="#94A3B8">CONTEXT WINDOW</text>
-      <text x="830" y="465" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#F8FAFC">{ctx_k}</text>
-    </svg>"""
-    encoded = urllib.parse.quote(svg)
-    return f'<div style="margin-bottom:20px;"><img src="data:image/svg+xml;utf8,{encoded}" alt="{model["name"]} API Pricing Card" style="width:100%; height:auto; border-radius:10px; display:block;"/></div>'
+    # Menggunakan gambar PNG dinamis berbasis URL HTTPS asli (lolos filter Blogger & tampil di homepage)
+    title_text = urllib.parse.quote(f"{model['name']}\n${model['in_price']}/1M In  |  ${model['out_price']}/1M Out  |  {model['context']//1000}K Context")
+    img_url = f"https://placehold.co/1200x630/0A0A0A/FF6B00.png?text={title_text}&font=roboto"
+    return f'<div style="margin-bottom:20px;"><img src="{img_url}" alt="{model["name"]} API Pricing & Token Cost" style="width:100%; height:auto; border-radius:10px; display:block;"/></div>'
 
 def build_post_html(model, ai_data):
     safe_id = model["id"].replace("/", "_").replace("-", "_").replace(".", "_")
