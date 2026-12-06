@@ -78,11 +78,10 @@ STRICT RULES:
     return json.loads(response.text)
 
 def generate_hero_card_img(model):
-    # Menggunakan gambar PNG dinamis berbasis URL HTTPS asli (lolos filter Blogger & tampil di homepage)
-    title_text = urllib.parse.quote(f"{model['name']}\n${model['in_price']}/1M In  |  ${model['out_price']}/1M Out  |  {model['context']//1000}K Context")
+    ctx_str = f"{model['context'] // 1000}K Context" if model['context'] < 1000000 else f"{model['context'] / 1000000:.1f}M Context"
+    title_text = urllib.parse.quote(f"{model['name']}\n${model['in_price']}/1M In  |  ${model['out_price']}/1M Out\n{ctx_str}")
     img_url = f"https://placehold.co/1200x630/0A0A0A/FF6B00.png?text={title_text}&font=roboto"
     return f'<div style="margin-bottom:20px;"><img src="{img_url}" alt="{model["name"]} API Pricing & Token Cost" style="width:100%; height:auto; border-radius:10px; display:block;"/></div>'
-
 def build_post_html(model, ai_data):
     safe_id = model["id"].replace("/", "_").replace("-", "_").replace(".", "_")
     in_p = model["in_price"]
