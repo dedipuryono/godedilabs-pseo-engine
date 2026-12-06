@@ -71,10 +71,10 @@ STRICT RULES:
 5. BANNED WORDS: delve, tapestry, ever-evolving, landscape, game-changer, unlock, unleash, realm, testament, in conclusion. Write like a senior systems architect.
 """
     response = client.models.generate_content(
-        model="gemini-2.5-flash",
-        contents=prompt,
-        config={"response_mime_type": "application/json"}
-    )
+    model="gemini-3.5-flash-lite",
+    contents=prompt,
+    config={"response_mime_type": "application/json"}
+)
     return json.loads(response.text)
 
 def build_post_html(model, ai_data):
