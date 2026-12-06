@@ -4,5 +4,7 @@
   "z-ai/glm-5.4",
   "amazon/ergo-1.0",
   "~google/gemini-hydrogen-latest",
-  "~google/gemini-carbon-latest"
+  "~google/gemini-carbon-latest",
+  "~google/gemini-neon-latest",
+  "~moonshotai/kimi-pro-latest"
 ]
