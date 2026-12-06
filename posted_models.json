@@ -2,5 +2,7 @@
   "qwen/qwen4-35b-a3b",
   "minimax/minimax-m4",
   "z-ai/glm-5.4",
-  "amazon/ergo-1.0"
+  "amazon/ergo-1.0",
+  "~google/gemini-hydrogen-latest",
+  "~google/gemini-carbon-latest"
 ]
