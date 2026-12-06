@@ -140,7 +140,7 @@ def build_post_html(model, ai_data):
       <div style="font-size:11px; color:#94a3b8; text-transform:uppercase;">Estimated Monthly Cost (30 Days)</div>
       <div id="res_{safe_id}" style="font-size:26px; font-weight:800; color:#38bdf8;">$0.00</div>
     </div>
-    <a href="/p/llm-api-cost-calculator.html" style="background:#FF6B00; color:#ffffff; padding:8px 14px; font-size:12px; font-weight:700; text-decoration:none; border-radius:6px;">Compare All Models →</a>
+    <a href="/p/llm-api-cost-token-calculator.html" style="background:#FF6B00; color:#ffffff; padding:8px 14px; font-size:12px; font-weight:700; text-decoration:none; border-radius:6px;">Compare All Models →</a>
   </div>
 </div>
 <script>
