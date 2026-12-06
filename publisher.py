@@ -1,6 +1,7 @@
 import os
 import json
 import time
+import urllib.parse
 import requests
 from google import genai
 from google.oauth2.credentials import Credentials
@@ -12,7 +13,7 @@ GEMINI_API_KEY = os.environ["GEMINI_API_KEY"]
 CLIENT_ID = os.environ["BLOGGER_CLIENT_ID"]
 CLIENT_SECRET = os.environ["BLOGGER_CLIENT_SECRET"]
 REFRESH_TOKEN = os.environ["BLOGGER_REFRESH_TOKEN"]
-POSTS_PER_RUN = 2  # Terbitkan 2 halaman presisi per hari (aman untuk AdSense)
+POSTS_PER_RUN = 2
 
 HISTORY_FILE = "posted_models.json"
 
@@ -40,7 +41,6 @@ def fetch_openrouter_models():
             out_price = float(pricing.get("completion", 0)) * 1_000_000
         except (ValueError, TypeError):
             continue
-        # Filter hanya model berbayar aktif dengan konteks >= 8k
         if in_price > 0 and out_price > 0 and m.get("context_length", 0) >= 8192:
             valid_models.append({
                 "id": m["id"],
@@ -71,15 +71,13 @@ STRICT RULES:
 5. BANNED WORDS: delve, tapestry, ever-evolving, landscape, game-changer, unlock, unleash, realm, testament, in conclusion. Write like a senior systems architect.
 """
     response = client.models.generate_content(
-    model="gemini-3.5-flash-lite",
-    contents=prompt,
-    config={"response_mime_type": "application/json"}
-)
+        model="gemini-3.5-flash-lite",
+        contents=prompt,
+        config={"response_mime_type": "application/json"}
+    )
     return json.loads(response.text)
-import urllib.parse
 
 def generate_hero_card_img(model):
-    # Membuat gambar SVG kartu teknis beresolusi tinggi (1200x630) via Data URI
     provider = model["id"].split("/")[0].upper()
     name_clean = model["name"][:34]
     ctx_k = f"{model['context'] // 1000}K" if model['context'] < 1000000 else f"{model['context'] / 1000000:.1f}M"
@@ -105,14 +103,8 @@ def generate_hero_card_img(model):
     </svg>"""
     encoded = urllib.parse.quote(svg)
     return f'<div style="margin-bottom:20px;"><img src="data:image/svg+xml;utf8,{encoded}" alt="{model["name"]} API Pricing Card" style="width:100%; height:auto; border-radius:10px; display:block;"/></div>'
-def build_post_html(model, ai_data):
-    safe_id = model["id"].replace("/", "_").replace("-", "_").replace(".", "_")
-    in_p = model["in_price"]
-    out_p = model["out_price"]
-    ctx_k = f"{model['context']:,}"
 
-    html = f"""
-    def build_post_html(model, ai_data):
+def build_post_html(model, ai_data):
     safe_id = model["id"].replace("/", "_").replace("-", "_").replace(".", "_")
     in_p = model["in_price"]
     out_p = model["out_price"]
@@ -121,7 +113,6 @@ def build_post_html(model, ai_data):
 
     html = f"""
 {hero_card}
-<!-- Zero-Fluff Answer Block for Google AI Overviews -->
 <!-- Zero-Fluff Answer Block for Google AI Overviews -->
 <div style="background:#f8fafc; border-left:4px solid #FF6B00; padding:16px 20px; margin-bottom:24px; font-size:15px; color:#0f172a;">
   <strong>Executive Pricing Summary:</strong> {ai_data['summary_fact']}
@@ -157,7 +148,7 @@ def build_post_html(model, ai_data):
 
 <!-- Embedded Interactive Model Cost Calculator -->
 <div style="background:#ffffff; border:1px solid #cbd5e1; border-radius:10px; padding:20px; margin:28px 0; box-shadow:0 4px 6px -1px rgba(0,0,0,0.05);">
-  <h3 style="margin-top:0; font-size:18px; color:#0f172a;">Interactive {model['name']} Monthly Cost Estimator</h3>
+  <h3 style="margin-top:0 !important; font-size:18px; color:#0f172a;">Interactive {model['name']} Monthly Cost Estimator</h3>
   <p style="font-size:13px; color:#475569; margin-bottom:14px;">Adjust your expected daily request volume to calculate exact API spend for this model:</p>
   <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(160px, 1fr)); gap:12px; margin-bottom:16px;">
     <div>
