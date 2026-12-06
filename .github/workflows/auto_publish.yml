@@ -1,0 +1,41 @@
+name: GodediLabs Automated pSEO Publisher
+
+on:
+  schedule:
+    - cron: '0 1 * * *'  # Berjalan otomatis setiap hari pukul 01:00 UTC (08:00 WIB)
+  workflow_dispatch:     # Tombol jalankan manual untuk tes pertama kali
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests google-genai google-api-python-client google-auth
+
+      - name: Run pSEO Publisher
+        env:
+          BLOG_ID: ${{ secrets.BLOG_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}
+          BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
+          BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
+        run: python publisher.py
+
+      - name: Commit updated model history
+        run: |
+          git config user.name "GodediLabs Bot"
+          git config user.email "bot@godedi.net"
+          git add posted_models.json
+          git diff --staged --quiet || git commit -m "chore: update posted models list"
+          git push
