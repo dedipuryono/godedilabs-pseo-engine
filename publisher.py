@@ -134,6 +134,7 @@ def build_post_html(model, ai_data):
     <div style="display:flex; flex-direction:column; gap:8px; min-width:185px;">
   <a href="https://runpod.io?ref=r8kkhyia" target="_blank" rel="nofollow sponsored noopener" style="background:#FF6B00; color:#ffffff; text-align:center; padding:10px 14px; font-size:13px; font-weight:700; text-decoration:none; border-radius:6px;">Deploy on Cloud GPU →</a>
   <a href="https://try.elevenlabs.io/rygkxw8fm9sj" target="_blank" rel="nofollow sponsored noopener" style="background:transparent; border:1px solid #64748b; color:#e2e8f0; text-align:center; padding:7px 12px; font-size:12px; font-weight:600; text-decoration:none; border-radius:6px;">Add Voice AI API (Free Tier)</a>
+  <a href="https://cloud.vast.ai/?ref_id=882585" target="_blank" rel="nofollow sponsored noopener" style="background:transparent; border:1px solid #64748b; color:#e2e8f0; text-align:center; padding:8px 12px; font-size:12px; font-weight:600; text-decoration:none; border-radius:6px;">Rent Low-Cost GPU on Vast.ai</a>
   <a href="https://www.godedi.net" style="background:transparent; border:1px solid #64748b; color:#e2e8f0; text-align:center; padding:7px 12px; font-size:12px; font-weight:600; text-decoration:none; border-radius:6px;">Compare All Model Rates</a>
     </div>
   </div>
