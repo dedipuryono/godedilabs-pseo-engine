@@ -123,7 +123,20 @@ def build_post_html(model, ai_data):
     </tr>
   </tbody>
 </table>
-
+<!-- High-Converting B2B Affiliate CTA Box -->
+<div style="background:linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border:1px solid #334155; border-radius:10px; padding:18px 20px; margin:24px 0; color:#f8fafc;">
+  <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px;">
+    <div style="flex:1; min-width:240px;">
+      <span style="background:#FF6B00; color:#fff; font-size:10px; font-weight:800; padding:3px 8px; border-radius:4px; text-transform:uppercase; letter-spacing:0.5px;">Infrastructure Optimization</span>
+      <h4 style="margin:8px 0 4px 0 !important; font-size:16px; color:#ffffff;">Cut {model['name']} Inference Costs by up to 60%</h4>
+      <p style="margin:0; font-size:13px; color:#cbd5e1; line-height:1.5;">Running high-volume production workloads? Deploy dedicated serverless GPU endpoints on RunPod with per-second billing and zero cold-start bottlenecks.</p>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:8px; min-width:185px;">
+      <a href="https://runpod.io?ref=r8kkhyia" target="_blank" rel="nofollow sponsored noopener" style="background:#FF6B00; color:#ffffff; text-align:center; padding:10px 14px; font-size:13px; font-weight:700; text-decoration:none; border-radius:6px;">Deploy on Cloud GPU →</a>
+      <a href="https://www.godedi.net" style="background:transparent; border:1px solid #64748b; color:#e2e8f0; text-align:center; padding:7px 12px; font-size:12px; font-weight:600; text-decoration:none; border-radius:6px;">Compare All Model Rates</a>
+    </div>
+  </div>
+</div>
 <!-- Embedded Interactive Model Cost Calculator -->
 <div style="background:#ffffff; border:1px solid #cbd5e1; border-radius:10px; padding:20px; margin:28px 0; box-shadow:0 4px 6px -1px rgba(0,0,0,0.05);">
   <h3 style="margin-top:0 !important; font-size:18px; color:#0f172a;">Interactive {model['name']} Monthly Cost Estimator</h3>
@@ -150,6 +163,7 @@ def build_post_html(model, ai_data):
     <a href="/p/llm-api-cost-token-calculator.html" style="background:#FF6B00; color:#ffffff; padding:8px 14px; font-size:12px; font-weight:700; text-decoration:none; border-radius:6px;">Compare All Models →</a>
   </div>
 </div>
+
 <script>
 (function(){{
   const inEl = document.getElementById("in_{safe_id}");
