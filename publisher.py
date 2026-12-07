@@ -132,8 +132,9 @@ def build_post_html(model, ai_data):
       <p style="margin:0; font-size:13px; color:#cbd5e1; line-height:1.5;">Running high-volume production workloads? Deploy dedicated serverless GPU endpoints on RunPod with per-second billing and zero cold-start bottlenecks.</p>
     </div>
     <div style="display:flex; flex-direction:column; gap:8px; min-width:185px;">
-      <a href="https://runpod.io?ref=r8kkhyia" target="_blank" rel="nofollow sponsored noopener" style="background:#FF6B00; color:#ffffff; text-align:center; padding:10px 14px; font-size:13px; font-weight:700; text-decoration:none; border-radius:6px;">Deploy on Cloud GPU →</a>
-      <a href="https://www.godedi.net" style="background:transparent; border:1px solid #64748b; color:#e2e8f0; text-align:center; padding:7px 12px; font-size:12px; font-weight:600; text-decoration:none; border-radius:6px;">Compare All Model Rates</a>
+  <a href="https://runpod.io?ref=r8kkhyia" target="_blank" rel="nofollow sponsored noopener" style="background:#FF6B00; color:#ffffff; text-align:center; padding:10px 14px; font-size:13px; font-weight:700; text-decoration:none; border-radius:6px;">Deploy on Cloud GPU →</a>
+  <a href="https://try.elevenlabs.io/rygkxw8fm9sj" target="_blank" rel="nofollow sponsored noopener" style="background:transparent; border:1px solid #64748b; color:#e2e8f0; text-align:center; padding:7px 12px; font-size:12px; font-weight:600; text-decoration:none; border-radius:6px;">Add Voice AI API (Free Tier)</a>
+  <a href="https://www.godedi.net" style="background:transparent; border:1px solid #64748b; color:#e2e8f0; text-align:center; padding:7px 12px; font-size:12px; font-weight:600; text-decoration:none; border-radius:6px;">Compare All Model Rates</a>
     </div>
   </div>
 </div>
