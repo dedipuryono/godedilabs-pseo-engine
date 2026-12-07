@@ -6,5 +6,7 @@
   "~google/gemini-hydrogen-latest",
   "~google/gemini-carbon-latest",
   "~google/gemini-neon-latest",
-  "~moonshotai/kimi-pro-latest"
+  "~moonshotai/kimi-pro-latest",
+  "stepfun/step-5",
+  "inclusionai/lingsante-3.1-air-vl"
 ]
