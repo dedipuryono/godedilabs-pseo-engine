@@ -8,5 +8,7 @@
   "~google/gemini-neon-latest",
   "~moonshotai/kimi-pro-latest",
   "stepfun/step-5",
-  "inclusionai/lingsante-3.1-air-vl"
+  "inclusionai/lingsante-3.1-air-vl",
+  "inclusionai/ling-3.2-air",
+  "upstage/solar-pro-4-contributor"
 ]
