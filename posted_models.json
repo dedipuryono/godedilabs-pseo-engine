@@ -10,5 +10,7 @@
   "stepfun/step-5",
   "inclusionai/lingsante-3.1-air-vl",
   "inclusionai/ling-3.2-air",
-  "upstage/solar-pro-4-contributor"
+  "upstage/solar-pro-4-contributor",
+  "qwen/qwen4-35b-a3b:tee",
+  "upstage/solar-mini-4-5"
 ]
