@@ -12,5 +12,7 @@
   "inclusionai/ling-3.2-air",
   "upstage/solar-pro-4-contributor",
   "qwen/qwen4-35b-a3b:tee",
-  "upstage/solar-mini-4-5"
+  "upstage/solar-mini-4-5",
+  "google/gemini-nano-banana-3",
+  "amazon/ergo-1.0:tee"
 ]
