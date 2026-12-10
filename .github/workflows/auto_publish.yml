@@ -2,8 +2,8 @@ name: GodediLabs Automated pSEO Publisher
 
 on:
   schedule:
-    - cron: '23 1 * * *'  # Berjalan otomatis sekitar pukul 08.23 WIB
-  workflow_dispatch:       # Tombol jalankan manual
+    - cron: '47 21 * * *'  # Masuk antrean pukul 04:47 WIB (terbit sekitar pukul 06.00 - 08.00 WIB)
+  workflow_dispatch:
 
 permissions:
   contents: write
