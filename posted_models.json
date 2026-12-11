@@ -18,5 +18,7 @@
   "xiaomi/mimo-v2.6-flash-mopd",
   "thinkingmachines/inkling-2-mini",
   "thinkingmachines/inkling-2-mini:tee",
-  "radixark/daisyrose-27b"
+  "radixark/daisyrose-27b",
+  "mistralai/pixtral-large-2502",
+  "google/gemini-4-neon"
 ]
