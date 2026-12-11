@@ -16,5 +16,7 @@
   "google/gemini-nano-banana-3",
   "amazon/ergo-1.0:tee",
   "xiaomi/mimo-v2.6-flash-mopd",
-  "thinkingmachines/inkling-2-mini"
+  "thinkingmachines/inkling-2-mini",
+  "thinkingmachines/inkling-2-mini:tee",
+  "radixark/daisyrose-27b"
 ]
