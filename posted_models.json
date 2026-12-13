@@ -22,5 +22,7 @@
   "mistralai/pixtral-large-2502",
   "google/gemini-4-neon",
   "openai/gpt-6.3-astra",
-  "openai/gpt-6.3-astra:batch"
+  "openai/gpt-6.3-astra:batch",
+  "google/gemini-4-neon:batch",
+  "openai/gpt-6.2-sol:batch"
 ]
