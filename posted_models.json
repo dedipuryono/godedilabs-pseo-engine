@@ -32,5 +32,7 @@
   "meta/muse-ember-1.1",
   "openai/gpt-6.2-sol-pro:batch",
   "juice/juice-1",
-  "deepseek/deepseek-v4.1-flash-1214"
+  "deepseek/deepseek-v4.1-flash-1214",
+  "mistralai/mistral-5-flash",
+  "mistralai/mistral-5-nano"
 ]
