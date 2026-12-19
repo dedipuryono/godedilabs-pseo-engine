@@ -34,5 +34,7 @@
   "juice/juice-1",
   "deepseek/deepseek-v4.1-flash-1214",
   "mistralai/mistral-5-flash",
-  "mistralai/mistral-5-nano"
+  "mistralai/mistral-5-nano",
+  "~google/gemini-helium-latest",
+  "google/gemini-helium"
 ]
