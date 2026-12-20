@@ -36,5 +36,7 @@
   "mistralai/mistral-5-flash",
   "mistralai/mistral-5-nano",
   "~google/gemini-helium-latest",
-  "google/gemini-helium"
+  "google/gemini-helium",
+  "prime-intellect/intellect-4",
+  "meta/muse-glimmer-1.5"
 ]
