@@ -38,5 +38,7 @@
   "~google/gemini-helium-latest",
   "google/gemini-helium",
   "prime-intellect/intellect-4",
-  "meta/muse-glimmer-1.5"
+  "meta/muse-glimmer-1.5",
+  "google/gemini-helium:batch",
+  "nex-agi/nex-ic"
 ]
