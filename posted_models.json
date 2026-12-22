@@ -40,5 +40,7 @@
   "prime-intellect/intellect-4",
   "meta/muse-glimmer-1.5",
   "google/gemini-helium:batch",
-  "nex-agi/nex-ic"
+  "nex-agi/nex-ic",
+  "openai/gpt-6.2-cyber",
+  "anthropic/claude-opus-5.6"
 ]
