@@ -44,5 +44,7 @@
   "openai/gpt-6.2-cyber",
   "anthropic/claude-opus-5.6",
   "anthropic/claude-opus-5.6:batch",
-  "anthropic/claude-sonnet-5.6"
+  "anthropic/claude-sonnet-5.6",
+  "anthropic/claude-sonnet-5.6:batch",
+  "deepseek/deepseek-v4.1-flash-1214:batch"
 ]
