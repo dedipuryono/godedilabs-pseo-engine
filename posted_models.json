@@ -50,5 +50,7 @@
   "tencent/hy4.1-flash",
   "subquadratic/subq-savant-1.5",
   "moonshotai/kimi-k3.2-flash",
-  "deepseek/deepseek-v4.1-flash-1214:tee"
+  "deepseek/deepseek-v4.1-flash-1214:tee",
+  "tencent/hy4.1-flash:tee",
+  "qwen/qwen4-35b-a3b:batch"
 ]
