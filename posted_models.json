@@ -52,5 +52,7 @@
   "moonshotai/kimi-k3.2-flash",
   "deepseek/deepseek-v4.1-flash-1214:tee",
   "tencent/hy4.1-flash:tee",
-  "qwen/qwen4-35b-a3b:batch"
+  "qwen/qwen4-35b-a3b:batch",
+  "meta/muse-glimmer-1.5:tee",
+  "google/gemini-nano-banana-3:batch"
 ]
