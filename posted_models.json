@@ -56,5 +56,7 @@
   "meta/muse-glimmer-1.5:tee",
   "google/gemini-nano-banana-3:batch",
   "~moonshotai/kimi-pro-latest:tee",
-  "openai/gpt-6.2-astra-pro:batch"
+  "openai/gpt-6.2-astra-pro:batch",
+  "amazon/ergo-1.0:batch",
+  "openai/gpt-6.2-sol"
 ]
