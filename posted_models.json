@@ -60,5 +60,7 @@
   "amazon/ergo-1.0:batch",
   "openai/gpt-6.2-sol",
   "qwen/qwen4-max",
-  "inclusionai/ling-3.2-flash"
+  "inclusionai/ling-3.2-flash",
+  "tencent/hy4-flash",
+  "google/gemini-4-hydrogen"
 ]
