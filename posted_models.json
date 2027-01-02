@@ -62,5 +62,7 @@
   "qwen/qwen4-max",
   "inclusionai/ling-3.2-flash",
   "tencent/hy4-flash",
-  "google/gemini-4-hydrogen"
+  "google/gemini-4-hydrogen",
+  "river/river-1-base",
+  "z-ai/glm-5.4:tee"
 ]
